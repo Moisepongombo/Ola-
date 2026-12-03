@@ -1,0 +1,90 @@
+# Lance Ola! dans un iPhone virtuel et prend une capture de chaque écran (mode démo, DEBUG uniquement).
+# Les images sont publiées sur la branche « captures » du dépôt.
+name: Captures d'écran
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["Ola/**", "project.yml", ".github/workflows/captures.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  captures:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Xcode le plus récent
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode*.app | sort -V | tail -1)"
+
+      - name: Générer le projet
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Démarrer un iPhone virtuel
+        run: |
+          UDID="$(xcrun simctl list devices available -j | python3 -c "
+          import sys,json
+          d=json.load(sys.stdin)['devices']
+          c=[x for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone') and 'Pro' in x['name'] and 'Max' not in x['name']]
+          c=c or [x for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')]
+          print(c[-1]['udid'])")"
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
+
+      - name: Compiler pour le simulateur (Debug)
+        run: |
+          xcodebuild -project Ola.xcodeproj -scheme Ola -configuration Debug \
+            -destination "id=$UDID" -derivedDataPath build \
+            -skipMacroValidation -skipPackagePluginValidation build
+          xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/Ola.app
+
+      - name: Prendre les captures
+        run: |
+          mkdir -p shots
+          shot () {
+            NAME="$1"; shift
+            xcrun simctl terminate "$UDID" com.moise.ola 2>/dev/null || true
+            xcrun simctl launch "$UDID" com.moise.ola -demo "$@"
+            sleep 7
+            xcrun simctl io "$UDID" screenshot "shots/$NAME.png"
+          }
+          for MODE in light dark; do
+            xcrun simctl ui "$UDID" appearance $MODE
+            shot "$MODE-01-aujourdhui" -tab today
+            shot "$MODE-02-discuter" -tab chat
+            shot "$MODE-03-rebond" -tab chat -open rebond
+            shot "$MODE-04-ola" -tab chat -open ola
+            shot "$MODE-05-journal" -tab journal
+            shot "$MODE-06-jeux" -tab games
+            shot "$MODE-07-taches" -tab tasks
+            shot "$MODE-08-defi" -tab today -challenge
+            shot "$MODE-09-monde" -tab today -world
+            shot "$MODE-10-reglages" -tab today -settings
+            shot "$MODE-11-verrou" -tab today -locked
+          done
+          ls -la shots
+
+      - name: Publier les captures sur la branche « captures »
+        run: |
+          cd shots
+          git init -q -b captures
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Captures de ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" captures
+
+      - name: Garder les captures (onglet Actions)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: captures
+          path: shots

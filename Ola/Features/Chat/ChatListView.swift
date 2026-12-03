@@ -55,7 +55,11 @@ struct ChatListView: View {
             .searchable(text: $search, prompt: "Rechercher dans tes conversations")
             .navigationTitle("Discuter")
             .navigationDestination(for: Conversation.self) { ChatView(conversation: $0) }
-            .onAppear { cleanEmpty(); consumePending() }
+            .onAppear {
+                cleanEmpty(); consumePending()
+                if let m = DemoMode.argument(after: "-open"), path.isEmpty,
+                   let c = conversations.first(where: { $0.mode.rawValue == m && !$0.messages.isEmpty }) { path = [c] }
+            }
             .onChange(of: services.selectedTab) { _, _ in consumePending() }
         }
     }

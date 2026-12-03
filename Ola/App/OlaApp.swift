@@ -26,7 +26,12 @@ struct OlaApp: App {
                     .environment(lock)
                     .environment(services)
                     .modelContainer(container)
-                    .task { await services.rescheduleAll() }
+                    .task {
+                        #if DEBUG
+                        if DemoMode.isOn { DemoMode.seedIfNeeded(context: container.mainContext); return }
+                        #endif
+                        await services.rescheduleAll()
+                    }
             } else {
                 // Pas de crash : un message clair si le stockage chiffré est inaccessible.
                 ContentUnavailableView("Stockage indisponible",

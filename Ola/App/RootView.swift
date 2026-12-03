@@ -35,12 +35,15 @@ struct RootView: View {
             case .background: lock.lock()
             case .active:
                 services.refreshStatus()
-                Task { await services.rescheduleAll() }
+                if !DemoMode.isOn { Task { await services.rescheduleAll() } }
                 if lock.isLocked { Task { await lock.unlock() } }
             default: break
             }
         }
-        .task { if lock.isLocked { await lock.unlock() } }
+        .task {
+            if DemoMode.has("-settings") { showSettings = true }
+            if lock.isLocked { await lock.unlock() }
+        }
     }
 
     private func withSettings(_ view: some View) -> some View {

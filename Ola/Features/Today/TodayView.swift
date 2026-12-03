@@ -10,6 +10,8 @@ struct TodayView: View {
     @State private var challenge: ChallengeRecord?
     @State private var generated: [TipKind: Tip] = [:]
     @State private var loading: TipKind?
+    @State private var showWorld = DemoMode.has("-world")
+    @State private var showChallenge = DemoMode.has("-challenge")
 
     private var greeting: String {
         let h = Calendar.current.component(.hour, from: Date())
@@ -101,6 +103,8 @@ struct TodayView: View {
                 .padding()
             }
             .navigationTitle("Aujourd'hui")
+            .navigationDestination(isPresented: $showWorld) { WorldView() }
+            .navigationDestination(isPresented: $showChallenge) { ChallengeView() }
             .navigationBarTitleDisplayMode(.inline)
             .onAppear { challenge = ChallengeStore.today(context: context, engine: services.challenges) }
         }

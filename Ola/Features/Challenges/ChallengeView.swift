@@ -11,7 +11,7 @@ struct ChallengeView: View {
     @State private var celebrate = false
 
     var body: some View {
-        NavigationStack {
+        Group {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
                     if let today {

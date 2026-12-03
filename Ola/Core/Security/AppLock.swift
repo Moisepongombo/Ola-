@@ -11,12 +11,12 @@ final class AppLock {
     private(set) var isAuthenticating = false
 
     init() {
-        isLocked = AppSettings.lockEnabled
+        isLocked = DemoMode.isOn ? DemoMode.has("-locked") : AppSettings.lockEnabled
     }
 
     /// Verrouille dès que l'app passe en arrière-plan.
     func lock() {
-        guard AppSettings.lockEnabled else { return }
+        guard AppSettings.lockEnabled, !DemoMode.isOn else { return }
         isLocked = true
     }
 
