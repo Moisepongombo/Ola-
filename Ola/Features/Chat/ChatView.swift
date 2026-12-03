@@ -23,7 +23,8 @@ struct ChatView: View {
             ToolbarItem(placement: .principal) {
                 VStack(spacing: 0) {
                     Text(conversation.mode.title).font(.headline)
-                    Text(services.modelStatus.isReady ? "IA locale · hors ligne" : "IA indisponible")
+                    Text(services.modelStatus.isReady ? "IA locale · hors ligne"
+                         : services.modelStatus == .notDownloaded ? "Cerveau à télécharger (Réglages)" : services.modelStatus.explanation)
                         .font(.caption2).foregroundStyle(.secondary)
                 }
             }
@@ -237,9 +238,16 @@ struct AssistantMessageView: View {
     }
 
     private func markdown(_ t: String) -> AttributedString {
-        (try? AttributedString(markdown: t.trimmingCharacters(in: .whitespacesAndNewlines),
+        // Les listes « - » ou « * » deviennent de vraies puces.
+        let bulleted = t.split(separator: "\n", omittingEmptySubsequences: false).map { line -> String in
+            let s = String(line)
+            let trimmed = s.drop { $0 == " " }
+            if trimmed.hasPrefix("- ") || trimmed.hasPrefix("* ") { return "•  " + trimmed.dropFirst(2) }
+            return s
+        }.joined(separator: "\n")
+        return (try? AttributedString(markdown: bulleted.trimmingCharacters(in: .whitespacesAndNewlines),
                                options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace)))
-            ?? AttributedString(t)
+            ?? AttributedString(bulleted)
     }
 
     private func flash() {

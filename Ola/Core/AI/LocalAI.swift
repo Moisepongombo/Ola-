@@ -14,7 +14,7 @@ enum ModelStatus: Equatable {
     var explanation: String {
         switch self {
         case .ready: return "L'IA d'Ola tourne dans ton iPhone, hors ligne."
-        case .notDownloaded: return "Télécharge le cerveau d'Ola une seule fois (Réglages > Intelligence artificielle), en Wi-Fi."
+        case .notDownloaded: return "Le cerveau d'Ola n'est pas encore téléchargé. Il suffit de le faire une seule fois, en Wi-Fi."
         case .downloading(let p): return "Téléchargement du cerveau d'Ola : \(Int(p * 100)) %"
         case .loading: return "Ola se réveille…"
         case .failed(let m): return m

@@ -51,6 +51,7 @@ struct JournalView: View {
                             }
                         }
                     }
+                    .buttonStyle(.plain)
                     .swipeActions {
                         Button(role: .destructive) { context.delete(e); try? context.save() } label: { Label("Supprimer", systemImage: "trash") }
                         Button { services.openChat(.ola, starter: "J'aimerais en parler : « \(TextTools.truncate(e.text, to: 600)) »") } label: {

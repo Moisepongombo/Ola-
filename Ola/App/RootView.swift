@@ -4,13 +4,12 @@ struct RootView: View {
     @Environment(AppLock.self) private var lock
     @Environment(AppServices.self) private var services
     @Environment(\.scenePhase) private var phase
-    @State private var showSettings = false
 
     var body: some View {
         @Bindable var services = services
         ZStack {
             TabView(selection: $services.selectedTab) {
-                withSettings(TodayView())
+                TodayView()
                     .tabItem { Label("Aujourd'hui", systemImage: "sun.max.fill") }.tag(AppTab.today)
                 ChatListView()
                     .tabItem { Label("Discuter", systemImage: "bubble.left.and.bubble.right.fill") }.tag(AppTab.chat)
@@ -21,7 +20,7 @@ struct RootView: View {
                 TasksView()
                     .tabItem { Label("Tâches", systemImage: "checklist") }.tag(AppTab.tasks)
             }
-            .sheet(isPresented: $showSettings) { SettingsView() }
+            .sheet(isPresented: $services.showSettings) { SettingsView() }
 
             // Écran flouté dans le sélecteur d'apps : personne ne voit tes conversations.
             if phase != .active && !lock.isLocked {
@@ -41,19 +40,8 @@ struct RootView: View {
             }
         }
         .task {
-            if DemoMode.has("-settings") { showSettings = true }
+            if DemoMode.has("-settings") { services.showSettings = true }
             if lock.isLocked { await lock.unlock() }
-        }
-    }
-
-    private func withSettings(_ view: some View) -> some View {
-        view.overlay(alignment: .topTrailing) {
-            Button { showSettings = true } label: {
-                Image(systemName: "gearshape.fill").font(.title3).padding(10)
-                    .background(.ultraThinMaterial, in: .circle)
-            }
-            .padding(.trailing, 16).padding(.top, 6)
-            .accessibilityLabel("Réglages")
         }
     }
 }

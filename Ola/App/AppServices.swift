@@ -16,6 +16,7 @@ final class AppServices {
     /// Conversation à ouvrir (depuis le journal ou un jeu).
     var pendingChat: (mode: ChatMode, starter: String)?
     var selectedTab: AppTab = DemoMode.initialTab
+    var showSettings = false
     /// Premier message envoyé automatiquement à l'ouverture d'une conversation.
     var pendingStarters: [UUID: String] = [:]
 

@@ -106,6 +106,12 @@ struct TodayView: View {
             .navigationDestination(isPresented: $showWorld) { WorldView() }
             .navigationDestination(isPresented: $showChallenge) { ChallengeView() }
             .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button { services.showSettings = true } label: { Image(systemName: "gearshape") }
+                        .accessibilityLabel("Réglages")
+                }
+            }
             .onAppear { challenge = ChallengeStore.today(context: context, engine: services.challenges) }
         }
     }
