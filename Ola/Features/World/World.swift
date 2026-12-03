@@ -231,7 +231,8 @@ final class RSSParser: NSObject, XMLParserDelegate {
         switch name {
         case "title": current?.title = text
         case "description", "summary": current?.summary = text
-        case "pubDate", "published", "updated", "dc:date": current?.date = current?.date ?? Self.date(text)
+        case "pubDate", "published", "updated", "dc:date":
+            if current != nil, current?.date == nil { current?.date = Self.date(text) }
         case "item", "entry":
             if let c = current, !c.title.isEmpty { items.append(c) }
             current = nil

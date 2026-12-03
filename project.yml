@@ -64,6 +64,9 @@ targets:
     platform: iOS
     sources:
       - path: OlaTests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
     dependencies:
       - target: Ola
 schemes:
