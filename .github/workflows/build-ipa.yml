@@ -1,0 +1,67 @@
+# Compile Ola gratuitement sur un Mac de GitHub et produit le fichier Ola.ipa (non signé).
+# Le fichier est ensuite signé avec TON Apple ID gratuit par SideStore (ou AltStore) au moment de l'installation.
+name: Construire Ola.ipa
+
+on:
+  workflow_dispatch:          # bouton « Run workflow » dans l'onglet Actions
+  push:
+    tags: ["v*"]              # ou en créant une version, ex. v1.0
+
+permissions:
+  contents: write             # nécessaire pour publier la version (Release)
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Choisir la version d'Xcode la plus récente
+        run: |
+          XCODE="$(ls -d /Applications/Xcode*.app | sort -V | tail -1)"
+          echo "Xcode utilisé : $XCODE"
+          sudo xcode-select -s "$XCODE"
+          xcodebuild -version
+
+      - name: Générer le projet Xcode
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Tests unitaires (informatif)
+        continue-on-error: true
+        run: |
+          SIM="$(xcrun simctl list devices available | grep -m1 'iPhone' | sed -E 's/^ *([^(]+) \(.*/\1/' | xargs)"
+          xcodebuild test -project Ola.xcodeproj -scheme Ola \
+            -destination "platform=iOS Simulator,name=$SIM" \
+            -skipMacroValidation -skipPackagePluginValidation | tail -40
+
+      - name: Compiler pour iPhone (sans signature)
+        run: |
+          xcodebuild -project Ola.xcodeproj -scheme Ola -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            -skipMacroValidation -skipPackagePluginValidation \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Fabriquer Ola.ipa
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/Ola.app Payload/
+          zip -qry Ola.ipa Payload
+          ls -lh Ola.ipa
+
+      - name: Garder le fichier (onglet Actions)
+        uses: actions/upload-artifact@v4
+        with:
+          name: Ola-ipa
+          path: Ola.ipa
+          retention-days: 30
+
+      - name: Publier la version (si tag v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: Ola.ipa

@@ -1,0 +1,338 @@
+[
+ {
+  "id": "t001",
+  "kind": "homme",
+  "category": "Hygiène",
+  "text": "Change de serviette de bain au moins une fois par semaine et fais-la sécher dépliée : une serviette humide garde les mauvaises odeurs et les bactéries."
+ },
+ {
+  "id": "t002",
+  "kind": "homme",
+  "category": "Hygiène",
+  "text": "Remplace ta brosse à dents tous les 3 mois, ou plus tôt si les poils s'écartent."
+ },
+ {
+  "id": "t003",
+  "kind": "homme",
+  "category": "Hygiène",
+  "text": "Brosse-toi aussi la langue : une grande partie de la mauvaise haleine vient de là."
+ },
+ {
+  "id": "t004",
+  "kind": "homme",
+  "category": "Odeur",
+  "text": "Le déodorant s'applique sur une peau propre et bien sèche, idéalement le soir aussi : il agit mieux pendant la nuit."
+ },
+ {
+  "id": "t005",
+  "kind": "homme",
+  "category": "Odeur",
+  "text": "Parfum : 2 à 3 pulvérisations suffisent (cou, poignets). On doit le sentir quand on s'approche, pas à trois mètres."
+ },
+ {
+  "id": "t006",
+  "kind": "homme",
+  "category": "Odeur",
+  "text": "Laisse tes chaussures respirer 24 h entre deux ports et alterne deux paires : elles sentiront moins et dureront plus longtemps."
+ },
+ {
+  "id": "t007",
+  "kind": "homme",
+  "category": "Peau",
+  "text": "La routine de base tient en 3 gestes : nettoyant doux, hydratant, et crème solaire le matin, même en hiver."
+ },
+ {
+  "id": "t008",
+  "kind": "homme",
+  "category": "Peau",
+  "text": "Ne te lave pas le visage à l'eau très chaude : elle assèche la peau. L'eau tiède suffit."
+ },
+ {
+  "id": "t009",
+  "kind": "homme",
+  "category": "Peau",
+  "text": "Change ta taie d'oreiller chaque semaine : elle accumule sébum et bactéries qui peuvent donner des boutons."
+ },
+ {
+  "id": "t010",
+  "kind": "homme",
+  "category": "Barbe",
+  "text": "Rase-toi après la douche : la vapeur ramollit le poil. Rase dans le sens du poil pour éviter les poils incarnés."
+ },
+ {
+  "id": "t011",
+  "kind": "homme",
+  "category": "Barbe",
+  "text": "Les poils incarnés sont fréquents chez les hommes aux cheveux crépus : une lame neuve et un exfoliant doux 2 fois par semaine aident beaucoup."
+ },
+ {
+  "id": "t012",
+  "kind": "homme",
+  "category": "Barbe",
+  "text": "Une barbe se lave et s'hydrate comme des cheveux : un peu d'huile à barbe évite les démangeaisons et les pellicules."
+ },
+ {
+  "id": "t013",
+  "kind": "homme",
+  "category": "Cheveux",
+  "text": "Cheveux crépus ou bouclés : moins de shampoing, plus d'hydratation. Un bonnet ou une taie en satin la nuit limite la casse."
+ },
+ {
+  "id": "t014",
+  "kind": "homme",
+  "category": "Mains",
+  "text": "Ongles courts et propres, cuticules repoussées : c'est un détail que beaucoup de gens remarquent en premier."
+ },
+ {
+  "id": "t015",
+  "kind": "homme",
+  "category": "Style",
+  "text": "Un vêtement qui tombe bien vaut mieux qu'un vêtement de marque. Fais ajuster la longueur de tes pantalons, ça change tout."
+ },
+ {
+  "id": "t016",
+  "kind": "homme",
+  "category": "Style",
+  "text": "La base d'une garde-robe : t-shirts unis blancs, noirs et gris, un jean brut, un chino, une veste, des baskets blanches propres."
+ },
+ {
+  "id": "t017",
+  "kind": "homme",
+  "category": "Style",
+  "text": "Accorde ta ceinture avec tes chaussures (cuir noir avec noir, brun avec brun)."
+ },
+ {
+  "id": "t018",
+  "kind": "homme",
+  "category": "Style",
+  "text": "Nettoie tes baskets blanches avec une vieille brosse à dents, de l'eau tiède et un peu de savon. Des chaussures propres relèvent toute la tenue."
+ },
+ {
+  "id": "t019",
+  "kind": "homme",
+  "category": "Linge",
+  "text": "Lave tes jeans à l'envers et à l'eau froide : la couleur tiendra beaucoup plus longtemps."
+ },
+ {
+  "id": "t020",
+  "kind": "homme",
+  "category": "Linge",
+  "text": "Ne surcharge pas la machine : le linge se lave mal et ressort froissé et parfois malodorant."
+ },
+ {
+  "id": "t021",
+  "kind": "homme",
+  "category": "Maison",
+  "text": "La règle des 2 minutes : si une tâche prend moins de 2 minutes (vaisselle, ranger un vêtement), fais-la tout de suite."
+ },
+ {
+  "id": "t022",
+  "kind": "homme",
+  "category": "Maison",
+  "text": "Fais ton lit dès le lever : 1 minute, et ta chambre a l'air rangée toute la journée."
+ },
+ {
+  "id": "t023",
+  "kind": "homme",
+  "category": "Maison",
+  "text": "Aère ta chambre 10 minutes par jour, même en hiver : l'air se renouvelle et les odeurs partent."
+ },
+ {
+  "id": "t024",
+  "kind": "homme",
+  "category": "Cuisine",
+  "text": "Prépare tes repas du lundi au mercredi le dimanche (meal prep) : moins de fast-food, plus d'économies."
+ },
+ {
+  "id": "t025",
+  "kind": "homme",
+  "category": "Savoir-vivre",
+  "text": "Regarde les gens dans les yeux quand tu leur parles et range ton téléphone pendant un repas : ça impressionne plus qu'une belle montre."
+ },
+ {
+  "id": "t026",
+  "kind": "hobby",
+  "category": "Musique",
+  "text": "Apprends une ligne de basse célèbre (« Another One Bites the Dust » est parfaite pour débuter) en 20 minutes par jour."
+ },
+ {
+  "id": "t027",
+  "kind": "hobby",
+  "category": "Musique",
+  "text": "Crée un beat simple avec une application de production musicale gratuite et ton clavier."
+ },
+ {
+  "id": "t028",
+  "kind": "hobby",
+  "category": "Photo",
+  "text": "Fais un projet « 1 photo par jour » pendant 30 jours sur un seul thème : les mains, les reflets, ou le ciel d'Ottawa."
+ },
+ {
+  "id": "t029",
+  "kind": "hobby",
+  "category": "Sport",
+  "text": "Essaie l'escalade de bloc : c'est social, ça muscle et ça fait travailler le cerveau. Une séance découverte suffit pour savoir si tu aimes."
+ },
+ {
+  "id": "t030",
+  "kind": "hobby",
+  "category": "Sport",
+  "text": "Mets-toi au patin sur le canal Rideau cet hiver : c'est gratuit et c'est l'une des plus grandes patinoires du monde."
+ },
+ {
+  "id": "t031",
+  "kind": "hobby",
+  "category": "Cuisine",
+  "text": "Cuisine un plat congolais que tu n'as jamais fait toi-même (pondu, moambe) et partage-le."
+ },
+ {
+  "id": "t032",
+  "kind": "hobby",
+  "category": "Cuisine",
+  "text": "Fais ton propre pain : farine, eau, sel, levure. Résultat en une après-midi, fierté garantie."
+ },
+ {
+  "id": "t033",
+  "kind": "hobby",
+  "category": "Lecture",
+  "text": "Rejoins ou crée un mini club de lecture avec 2 amis : un livre par mois, un café pour en parler."
+ },
+ {
+  "id": "t034",
+  "kind": "hobby",
+  "category": "Tech",
+  "text": "Construis un petit projet électronique avec un Arduino ou un Raspberry Pi : une lampe qui s'allume quand tu entres, par exemple."
+ },
+ {
+  "id": "t035",
+  "kind": "hobby",
+  "category": "Tech",
+  "text": "Crée un mini jeu vidéo en Swift ou en Python pendant un week-end."
+ },
+ {
+  "id": "t036",
+  "kind": "hobby",
+  "category": "Écriture",
+  "text": "Tiens un journal de gratitude : 3 lignes chaque soir dans Ola."
+ },
+ {
+  "id": "t037",
+  "kind": "hobby",
+  "category": "Langues",
+  "text": "Apprends le swahili ou une autre langue africaine 10 minutes par jour."
+ },
+ {
+  "id": "t038",
+  "kind": "hobby",
+  "category": "Jeux",
+  "text": "Apprends les échecs : les règles en une soirée, et des parties rapides contre des inconnus en ligne pour progresser."
+ },
+ {
+  "id": "t039",
+  "kind": "hobby",
+  "category": "Nature",
+  "text": "Fais une randonnée dans le parc de la Gatineau et photographie 5 couleurs différentes de la nature."
+ },
+ {
+  "id": "t040",
+  "kind": "hobby",
+  "category": "Créatif",
+  "text": "Essaie la calligraphie ou le lettering : un feutre pinceau suffit pour commencer."
+ },
+ {
+  "id": "t041",
+  "kind": "hobby",
+  "category": "Bénévolat",
+  "text": "Donne 2 heures par mois à une banque alimentaire ou à une association : tu rencontres des gens et ça fait du bien."
+ },
+ {
+  "id": "t042",
+  "kind": "hobby",
+  "category": "Danse",
+  "text": "Prends un cours d'essai de danse (afro, salsa, hip-hop) : excellent pour la confiance en soi."
+ },
+ {
+  "id": "t043",
+  "kind": "photo",
+  "category": "Golden hour",
+  "text": "Une heure avant le coucher du soleil, place-toi dos au soleil couchant : silhouette dorée, cheveux lumineux. Cadre en vertical pour Insta."
+ },
+ {
+  "id": "t044",
+  "kind": "photo",
+  "category": "Reflets",
+  "text": "Après la pluie, photographie le reflet des bâtiments dans une flaque, téléphone presque collé au sol."
+ },
+ {
+  "id": "t045",
+  "kind": "photo",
+  "category": "Café aesthetic",
+  "text": "Tasse de café, un livre ouvert, une lumière de fenêtre sur le côté : photo prise du dessus (flat lay), tons chauds."
+ },
+ {
+  "id": "t046",
+  "kind": "photo",
+  "category": "Ombres",
+  "text": "Utilise les ombres des stores ou d'une plante sur un mur ou un visage : lumière dure de midi, effet très Pinterest."
+ },
+ {
+  "id": "t047",
+  "kind": "photo",
+  "category": "Portrait mains",
+  "text": "Photographie seulement les mains : sur le clavier, autour d'une tasse, avec une montre. Simple et très esthétique."
+ },
+ {
+  "id": "t048",
+  "kind": "photo",
+  "category": "Ville la nuit",
+  "text": "Le soir, cadre les néons ou les feux des voitures et passe en mode nuit, téléphone posé contre un mur pour la stabilité."
+ },
+ {
+  "id": "t049",
+  "kind": "photo",
+  "category": "Minimalisme",
+  "text": "Un seul sujet, beaucoup d'espace vide autour (ciel, mur uni) : la règle des tiers place ton sujet sur un tiers de l'image."
+ },
+ {
+  "id": "t050",
+  "kind": "photo",
+  "category": "Hiver",
+  "text": "Neige qui tombe devant un lampadaire : expose sur la lumière, les flocons ressortent comme des étoiles."
+ },
+ {
+  "id": "t051",
+  "kind": "photo",
+  "category": "Mode",
+  "text": "Photo outfit : téléphone à hauteur de taille, légèrement incliné vers le haut, toi qui marches naturellement. Rafale pour capter le bon pas."
+ },
+ {
+  "id": "t052",
+  "kind": "photo",
+  "category": "Nourriture",
+  "text": "Un plat congolais coloré pris de haut sur un tissu wax : couleurs vives, contraste fort, très feed Instagram."
+ },
+ {
+  "id": "t053",
+  "kind": "photo",
+  "category": "Église et musique",
+  "text": "Ton clavier en gros plan, faible profondeur de champ (mode portrait), lumière chaude : DA « musician aesthetic »."
+ },
+ {
+  "id": "t054",
+  "kind": "photo",
+  "category": "Encadrement naturel",
+  "text": "Cadre ton sujet à travers une porte, une fenêtre ou des branches : ça crée de la profondeur."
+ },
+ {
+  "id": "t055",
+  "kind": "photo",
+  "category": "Noir et blanc",
+  "text": "Portrait en noir et blanc avec une seule source de lumière (fenêtre) : look éditorial, intemporel."
+ },
+ {
+  "id": "t056",
+  "kind": "photo",
+  "category": "Retouche",
+  "text": "Une même retouche sur toutes tes photos (mêmes tons, même chaleur) donne un feed cohérent : c'est ça, une DA."
+ }
+]

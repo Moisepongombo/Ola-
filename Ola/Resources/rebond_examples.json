@@ -1,0 +1,983 @@
+[
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle à la plage au coucher du soleil",
+"conversation": "",
+"taquine": "tu fais de la pub pour l'office du tourisme ou c'est vraiment aussi beau ?",
+"directe": "ce coucher de soleil mérite d'être vu en vrai, c'est où ?",
+"detendue": "c'est où ça ? j'ai besoin de vacances",
+"lecon": "On réagit au lieu, pas au physique."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle cuisine des crêpes",
+"conversation": "",
+"taquine": "je juge les gens à leur pâte à crêpes, montre la texture",
+"directe": "tu les réussis du premier coup ou la première finit à la poubelle ?",
+"detendue": "sucré ou salé, il faut choisir ton camp",
+"lecon": "Question à choix : on répond en deux secondes."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle lit un livre",
+"conversation": "",
+"taquine": "tu lis vraiment ou c'est pour la photo ?",
+"directe": "bon choix de livre, tu en es où ?",
+"detendue": "il vaut le coup ? je cherche quoi lire",
+"lecon": "Un livre = un sujet tout prêt."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle à la salle de sport",
+"conversation": "",
+"taquine": "tu fais la story avant ou après la séance ? sois honnête",
+"directe": "courage, moi j'ai abandonné au premier échauffement",
+"detendue": "tu t'entraînes pour quelque chose ou juste pour toi ?",
+"lecon": "Autodérision légère, aucune remarque sur le corps."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : son chat sur le canapé",
+"conversation": "",
+"taquine": "ton chat a l'air de payer le loyer à ta place",
+"directe": "il s'appelle comment ce boss ?",
+"detendue": "il a toujours cette tête ou c'est pour la caméra ?",
+"lecon": "L'animal est la porte d'entrée la plus facile."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : un concert de rap",
+"conversation": "",
+"taquine": "premier rang ou tu zoomes très bien ?",
+"directe": "il a chanté le meilleur son ou pas ?",
+"detendue": "c'était comment l'ambiance ?",
+"lecon": "On parle de ce qu'elle a vécu."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle à l'aéroport",
+"conversation": "",
+"taquine": "tu pars où sans moi ?",
+"directe": "bon voyage, tu ramènes quoi comme souvenir ?",
+"detendue": "vacances ou retour au pays ?",
+"lecon": "Petit jeu sur 'sans moi' : audacieux mais léger."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : un plat au restaurant",
+"conversation": "",
+"taquine": "ça a l'air trop bon pour être partagé, c'est où ?",
+"directe": "je note l'adresse, tu recommandes quoi d'autre ?",
+"detendue": "note sur 10 ?",
+"lecon": "La nourriture fait beaucoup répondre."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle en tenue de soirée",
+"conversation": "",
+"taquine": "il doit être chanceux.",
+"directe": "belle soirée en perspective, c'est quoi l'occasion ?",
+"detendue": "tu sors où ce soir ?",
+"lecon": "Vu dans une vraie conversation : la curiosité force la réponse."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : un match de foot à la télé",
+"conversation": "",
+"taquine": "tu es là pour le foot ou pour les joueurs ?",
+"directe": "tu supportes qui ? attention, ta réponse compte",
+"detendue": "tu as vu le but de la fin ?",
+"lecon": "Un défi gentil sur son équipe."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle fait du shopping",
+"conversation": "",
+"taquine": "tu dois choisir entre les deux, je vote pour la deuxième",
+"directe": "tu as pris laquelle finalement ?",
+"detendue": "c'est pour une occasion spéciale ?",
+"lecon": "On se met dans sa décision."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : une citation motivante",
+"conversation": "",
+"taquine": "c'est un message pour quelqu'un en particulier ?",
+"directe": "j'aime bien. c'est ta devise ?",
+"detendue": "tu passes une semaine compliquée ?",
+"lecon": "On réagit au sens, avec douceur."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : un selfie simple, mur blanc derrière",
+"conversation": "",
+"taquine": "je n'ai rien à commenter sur le décor, donc je vais juste te dire bonjour",
+"directe": "bonjour, j'aime bien ton énergie. tu fais quoi de beau aujourd'hui ?",
+"detendue": "bonne journée à toi. ça va la semaine ?",
+"lecon": "Sans détail exploitable : on reste simple et honnête."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : une randonnée en montagne",
+"conversation": "",
+"taquine": "vrai sommet ou tu t'es arrêtée à la photo ?",
+"directe": "enfin quelqu'un qui pourra me motiver à marcher",
+"detendue": "c'est où ? ça a l'air magnifique",
+"lecon": "Petit défi sur l'effort."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle chante en voiture",
+"conversation": "",
+"taquine": "le concert de demain c'est où ? je prends une place",
+"directe": "tu chantes juste en plus, c'est injuste",
+"detendue": "c'était quoi la chanson ?",
+"lecon": "On valorise le moment, avec humour."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « fan de sushis »",
+"conversation": "",
+"taquine": "on va devoir avoir une discussion sérieuse sur ton classement de sushis",
+"directe": "je connais un endroit qui va changer ton top 1",
+"detendue": "ton spot préféré c'est lequel ?",
+"lecon": "Rebondir sur la bio, pas sur 'salut'."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « je cherche quelqu'un qui me fait rire »",
+"conversation": "",
+"taquine": "pression énorme. j'essaie quand même : tu préfères les blagues nulles ou les vraies ?",
+"directe": "je suis drôle en vrai, mais il faut me tester autour d'un café",
+"detendue": "c'est quoi la dernière chose qui t'a fait rire ?",
+"lecon": "On joue avec la demande au lieu de la subir."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Photo : elle avec un chien",
+"conversation": "",
+"taquine": "je like pour le chien, toi tu es en bonus",
+"directe": "ton chien a plus de style que moi, il s'appelle comment ?",
+"detendue": "il a quel âge ?",
+"lecon": "Classique efficace."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « étudiante en médecine »",
+"conversation": "",
+"taquine": "j'ai mal quelque part, tu fais des consultations gratuites ?",
+"directe": "respect, médecine c'est du sérieux. tu vises quelle spécialité ?",
+"detendue": "tu dors combien d'heures par nuit en vrai ?",
+"lecon": "Le jeu de mots sur son domaine."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « voyages, café, Netflix »",
+"conversation": "",
+"taquine": "café le matin, Netflix le soir, et le voyage c'est quand ?",
+"directe": "prochain voyage prévu où ?",
+"detendue": "ta dernière série regardée ?",
+"lecon": "Choisir UN élément de la bio."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio vide, 3 photos",
+"conversation": "",
+"taquine": "ta bio est vide, donc je vais devoir tout deviner. je dis : tu aimes les pâtes",
+"directe": "tu me donnes un indice sur toi ? je commence : je cuisine mal",
+"detendue": "deux vérités et un mensonge sur toi, je devine",
+"lecon": "Le jeu 'deux vérités, un mensonge' fait beaucoup répondre."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Photo : elle au stade",
+"conversation": "",
+"taquine": "tu viens pour le match ou pour l'ambiance ?",
+"directe": "ton équipe, je dois savoir avant d'aller plus loin",
+"detendue": "tu vas souvent au stade ?",
+"lecon": "Une question qui demande d'assumer un camp."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « pas de prise de tête »",
+"conversation": "",
+"taquine": "parfait, alors on saute l'étape du 'salut ça va'",
+"directe": "simple : café ou balade pour se rencontrer ?",
+"detendue": "c'est quoi pour toi une prise de tête ?",
+"lecon": "On respecte son ton."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Photo : elle en blouse de laboratoire",
+"conversation": "",
+"taquine": "tu fais des expériences sur les gens qui te parlent ?",
+"directe": "tu travailles sur quoi en ce moment ?",
+"detendue": "c'est des études ou ton métier ?",
+"lecon": "Curiosité pour sa vie."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « fan de mangas »",
+"conversation": "",
+"taquine": "ton top 3, et je te dis si on peut continuer à parler",
+"directe": "quel manga tu me conseilles pour commencer ?",
+"detendue": "tu lis quoi en ce moment ?",
+"lecon": "Un défi sur ses goûts."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Profil : il aime la cuisine (utilisatrice qui écrit à un homme)",
+"conversation": "",
+"taquine": "tu cuisines vraiment ou c'est un mensonge de profil ?",
+"directe": "ton plat signature, je veux des preuves",
+"detendue": "tu cuisines quoi pour impressionner ?",
+"lecon": "Le même principe marche dans les deux sens."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Profil : il joue de la guitare (utilisatrice)",
+"conversation": "",
+"taquine": "tu joues aussi Wonderwall comme tout le monde ?",
+"directe": "tu joues depuis quand ?",
+"detendue": "tu fais des reprises ou tu composes ?",
+"lecon": "Petit clin d'œil, puis question simple."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « dimanche = brunch »",
+"conversation": "",
+"taquine": "dimanche : sport, sommeil ou brunch géant ? je crois connaître ta réponse",
+"directe": "ton meilleur brunch de la ville ?",
+"detendue": "sucré ou salé au brunch ?",
+"lecon": "Question à choix multiples."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Photo : elle en randonnée avec des amis",
+"conversation": "",
+"taquine": "laquelle c'est toi ? je mise sur celle qui sourit le plus",
+"directe": "tu fais souvent de la randonnée ?",
+"detendue": "c'était où ?",
+"lecon": "Un petit jeu, aucune comparaison physique."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « je danse »",
+"conversation": "",
+"taquine": "je danse très mal, tu donnes des cours ?",
+"directe": "quel style ? je veux être impressionné",
+"detendue": "tu danses depuis longtemps ?",
+"lecon": "Autodérision + question."
+},
+{
+"cat": "Premier message – croisés en vrai",
+"contexte": "Croisés à une soirée samedi, on a son Insta",
+"conversation": "",
+"taquine": "c'est le gars de samedi, celui qui danse mal",
+"directe": "c'était cool de te croiser samedi, on remet ça autour d'un café ?",
+"detendue": "tu as survécu à la soirée de samedi ?",
+"lecon": "Rappeler le moment partagé."
+},
+{
+"cat": "Premier message – croisés en vrai",
+"contexte": "Vus à l'église dimanche",
+"conversation": "",
+"taquine": "je crois que tu chantes plus fort que la chorale",
+"directe": "c'était un plaisir de te voir dimanche, on pourrait discuter après le culte la prochaine fois ?",
+"detendue": "tu vas souvent à ce culte ?",
+"lecon": "Respectueux et lié au lieu."
+},
+{
+"cat": "Premier message – croisés en vrai",
+"contexte": "Même cours à l'université",
+"conversation": "",
+"taquine": "tu as compris le cours d'hier ? parce que moi non",
+"directe": "on fait une séance de révision ensemble avant l'examen ?",
+"detendue": "tu as pris des notes au dernier cours ?",
+"lecon": "Un prétexte utile et réel."
+},
+{
+"cat": "Premier message – croisés en vrai",
+"contexte": "Collègue d'un autre service",
+"conversation": "",
+"taquine": "tu as survécu à la réunion de ce matin ?",
+"directe": "on prend un café à la pause demain ?",
+"detendue": "ça se passe bien dans ton service ?",
+"lecon": "Rester léger au travail, sans insister."
+},
+{
+"cat": "Premier message – croisés en vrai",
+"contexte": "Rencontrés dans le bus, elle a donné son Insta",
+"conversation": "",
+"taquine": "c'est l'inconnu du bus 12, tu t'en souviens ?",
+"directe": "content d'avoir osé te parler. on se voit en dehors du bus ?",
+"detendue": "tu es bien arrivée ?",
+"lecon": "Le contexte de rencontre devient la blague."
+},
+{
+"cat": "Premier message – croisés en vrai",
+"contexte": "Amie d'un ami, vue à un anniversaire",
+"conversation": "",
+"taquine": "c'est toi qui as mangé la dernière part de gâteau, non ?",
+"directe": "c'était sympa de te rencontrer chez Kevin, on se refait ça ?",
+"detendue": "tu connais Kevin depuis longtemps ?",
+"lecon": "L'ami commun rassure."
+},
+{
+"cat": "Premier message – croisés en vrai",
+"contexte": "Vue à la salle de sport",
+"conversation": "",
+"taquine": "tu m'as volé mon banc tout à l'heure, je réclame une explication",
+"directe": "on s'est croisés à la salle, je voulais te dire bonjour sans te déranger pendant ta séance",
+"detendue": "tu t'entraînes à quelle heure d'habitude ?",
+"lecon": "Montrer qu'on respecte son espace."
+},
+{
+"cat": "Premier message – croisés en vrai",
+"contexte": "Vus dans un café",
+"conversation": "",
+"taquine": "tu as pris le même café que moi, c'est un signe",
+"directe": "j'ai hésité à venir te parler au café, alors je le fais ici",
+"detendue": "tu y vas souvent ?",
+"lecon": "Honnêteté = confiance."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : t'es drôle toi mdr",
+"taquine": "je sais. mais je suis encore mieux en face",
+"directe": "alors il faut qu'on vérifie autour d'un café. jeudi ?",
+"detendue": "c'est toi qui me donnes de bonnes passes",
+"lecon": "Accepter le compliment, puis avancer."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : tu dis ça à toutes les filles",
+"taquine": "non, seulement à celles qui répondent aussi vite",
+"directe": "seulement à toi aujourd'hui, demain je ne promets rien",
+"detendue": "non, et tu me crois pas, je le vois",
+"lecon": "Retourner l'accusation avec humour."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Appli",
+"conversation": "Elle : je parie que tu es nul en cuisine",
+"taquine": "pari accepté. le perdant paie le dîner",
+"directe": "viens goûter et tu me diras",
+"detendue": "je fais des pâtes incroyables, c'est tout",
+"lecon": "Un pari mène au rendez-vous."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : t'es bien sûr de toi",
+"taquine": "il faut bien qu'un de nous deux le soit",
+"directe": "oui, surtout de vouloir te revoir",
+"detendue": "un peu. ça te dérange ?",
+"lecon": "Assumer sans écraser."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : c'est quoi ton signe astro ?",
+"taquine": "devine, et si tu trouves je t'invite",
+"directe": "balance, je te dis si on est compatibles",
+"detendue": "Lion. et toi ? je sens que ça va mal se passer",
+"lecon": "Entrer dans son jeu."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Appli",
+"conversation": "Elle : prouve-le",
+"taquine": "avec plaisir, mais il faudra se voir",
+"directe": "café samedi, et je te prouve tout",
+"detendue": "comment ? je suis ouvert aux défis",
+"lecon": "Un défi = une raison de se voir."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : je mange que des sushis",
+"taquine": "alors on a un problème, je suis team pizza",
+"directe": "je connais un spot sushi qui va changer ton top 1",
+"detendue": "ton préféré c'est lequel ?",
+"lecon": "Reprendre son mot."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : t'as des goûts bizarres",
+"taquine": "c'est pour ça que je te parle",
+"directe": "bizarre mais bon, tu vas voir",
+"detendue": "bizarres comment ? je veux des détails",
+"lecon": "Le compliment caché."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Snap",
+"conversation": "Elle : tu me fais rire mdrrr",
+"taquine": "attention, tu vas t'attacher",
+"directe": "alors on continue ça en vrai ?",
+"detendue": "c'est le but",
+"lecon": "Elle donne de l'intérêt : on peut proposer."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : je suis une ministre, mon planning est chargé",
+"taquine": "je réserve un créneau officiel alors",
+"directe": "madame la ministre, samedi 15h ça vous va ?",
+"detendue": "je comprends, je fais la queue",
+"lecon": "Prolonger SA blague (vu en vrai)."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Appli (utilisatrice)",
+"conversation": "Lui : tu fais quoi ce week-end ?",
+"taquine": "je réfléchis encore, propose quelque chose de bien",
+"directe": "je suis libre samedi après-midi",
+"detendue": "rien de prévu, et toi ?",
+"lecon": "Côté utilisatrice : on peut aussi guider."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : je suis difficile tu sais",
+"taquine": "parfait, j'aime les défis",
+"directe": "alors commence par un café, on verra",
+"detendue": "difficile comment ?",
+"lecon": "Ne pas se laisser intimider."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Insta",
+"conversation": "Lui : (long message) | Elle : ah ok",
+"taquine": "ok, j'ai compris, je parle trop. et ta journée à toi ?",
+"directe": "tu es dispo pour parler ou tu es en plein rush ?",
+"detendue": "bref. le meilleur moment de ta journée ?",
+"lecon": "Raccourcir immédiatement."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Appli",
+"conversation": "Elle : oui",
+"taquine": "oui à quoi ? à tout ? intéressant",
+"directe": "je sens que tu es occupée, je te laisse et je reviens plus tard",
+"detendue": "oui… et ?",
+"lecon": "Réponse sèche : alléger."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Insta",
+"conversation": "Elle : 😂",
+"taquine": "je vais prendre ça pour un oui",
+"directe": "rire c'est bien, répondre c'est mieux",
+"detendue": "au moins je t'ai fait rire",
+"lecon": "Un emoji seul : on relance par l'humour."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Insta",
+"conversation": "Elle : bof",
+"taquine": "bof, c'est le niveau de ma cuisine aussi",
+"directe": "pas de souci, on change de sujet. ton week-end ?",
+"detendue": "bof comment ?",
+"lecon": "On ne se vexe pas."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Appli",
+"conversation": "Elle : je sais pas",
+"taquine": "moi non plus, on est bien partis",
+"directe": "je choisis pour toi alors : café samedi ?",
+"detendue": "pas grave, on a le temps",
+"lecon": "Prendre l'initiative."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Insta",
+"conversation": "Elle : mdr",
+"taquine": "je suis payé au mdr, merci",
+"directe": "bon, quand est-ce qu'on se voit ?",
+"detendue": "sinon, ta semaine ?",
+"lecon": "Ne pas écrire plus long qu'elle."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Snap",
+"conversation": "Elle : ça va et toi",
+"taquine": "ça va bien. maintenant que les formalités sont faites, raconte-moi un truc intéressant",
+"directe": "bien, et encore mieux si on se voit cette semaine",
+"detendue": "ça va. tu fais quoi de beau ?",
+"lecon": "Sortir de la routine 'ça va'."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Appli",
+"conversation": "Elle : (répond une fois par jour, un mot)",
+"taquine": "je vois que tu es une personne très demandée",
+"directe": "je préfère te proposer directement : un café ce week-end ?",
+"detendue": "pas de pression, réponds quand tu veux",
+"lecon": "Soit on accélère, soit on laisse respirer."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Insta",
+"conversation": "Elle : oe",
+"taquine": "oe, l'art de la conversation",
+"directe": "je te laisse tranquille, bonne soirée",
+"detendue": "c'était une longue journée ?",
+"lecon": "Une porte de sortie élégante."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Insta",
+"conversation": "Elle : cool",
+"taquine": "cool cool cool",
+"directe": "on se capte un jour ?",
+"detendue": "tu fais quoi là ?",
+"lecon": "Si l'intérêt est bas, ne pas insister."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Insta",
+"conversation": "Elle : je te connais pas",
+"taquine": "c'est justement le but",
+"directe": "on peut régler ça autour d'un café",
+"detendue": "normal, je me présente : (ton prénom), et toi ?",
+"lecon": "Objection = invitation."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Insta",
+"conversation": "Elle : j'ai pas d'argent pour un resto",
+"taquine": "qui a dit que tu payais ? c'est une invitation",
+"directe": "c'est moi qui invite, tu choisis l'endroit",
+"detendue": "un café alors, c'est plus simple",
+"lecon": "Vu en vrai : retourner l'objection."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Insta",
+"conversation": "Elle : t'es pas mon style",
+"taquine": "laisse-moi deux semaines pour devenir ton style",
+"directe": "ok, mais tu as déjà vu mon style en vrai ?",
+"detendue": "c'est quoi ton style ?",
+"lecon": "Accepter avec humour, sans insister."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Appli",
+"conversation": "Elle : je suis occupée en ce moment",
+"taquine": "pas de souci, je prends rendez-vous chez ta secrétaire",
+"directe": "quand tu auras un moment, je suis partant pour un café",
+"detendue": "bon courage, on se parle plus tard",
+"lecon": "Respecter son rythme."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Insta",
+"conversation": "Elle : je réponds pas aux inconnus",
+"taquine": "et pourtant tu viens de le faire",
+"directe": "alors faisons connaissance, tu vas voir",
+"detendue": "je comprends. je suis un inconnu sympa, promis",
+"lecon": "Constater avec humour."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Snap",
+"conversation": "Elle : je cherche rien de sérieux",
+"taquine": "moi non plus, juste un bon café",
+"directe": "ok, alors on commence simple : un verre ?",
+"detendue": "pas de souci, on discute tranquille",
+"lecon": "Respecter son cadre."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Insta",
+"conversation": "Elle : on peut être amis",
+"taquine": "ami avec option, je note",
+"directe": "ça me va, on commence par un café entre amis",
+"detendue": "d'accord. mais je garde mes blagues",
+"lecon": "Après « amis » : léger, jamais sexuel."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Appli",
+"conversation": "Elle : tu es loin de chez moi",
+"taquine": "je suis prêt à faire le trajet pour un bon café",
+"directe": "on se retrouve à mi-chemin ?",
+"detendue": "tu habites où exactement ?",
+"lecon": "Proposer une solution."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Insta",
+"conversation": "Elle : je ne sors jamais de chez moi",
+"taquine": "ça tombe bien, moi aussi je suis célibataire",
+"directe": "alors je viens te sortir, samedi ?",
+"detendue": "pourquoi ? tu es plutôt casanière ?",
+"lecon": "Vu en vrai : le rebond sur ses mots."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Insta",
+"conversation": "Elle : pourquoi tu veux mon numéro ?",
+"taquine": "pour t'envoyer des blagues nulles en avant-première",
+"directe": "pour organiser notre café",
+"detendue": "c'est plus simple pour se parler",
+"lecon": "Une raison simple et drôle."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Insta",
+"conversation": "Elle : j'adore ce resto, leurs tacos sont trop bons",
+"taquine": "je ne te crois pas, il faut que je goûte pour valider",
+"directe": "alors tu m'y emmènes, tu choisis le jour",
+"detendue": "tu y vas souvent ?",
+"lecon": "Son lieu devient le rendez-vous."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Insta",
+"conversation": "Elle : à quelle heure ?",
+"taquine": "samedi 19h si madame est disponible",
+"directe": "samedi 19h, ça te va ?",
+"detendue": "dis-moi ce qui t'arrange",
+"lecon": "Donner un moment précis."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Appli",
+"conversation": "Elle : on se parle bien toi et moi",
+"taquine": "alors c'est le moment de vérifier en vrai",
+"directe": "café cette semaine ?",
+"detendue": "oui, c'est cool",
+"lecon": "Elle valide : proposer."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Insta",
+"conversation": "Elle : je connais pas ce quartier",
+"taquine": "je te fais la visite, guide officiel",
+"directe": "je t'emmène dans mon café préféré",
+"detendue": "c'est sympa, tu verras",
+"lecon": "Rendre la proposition utile."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Snap",
+"conversation": "Elle : et on va où ?",
+"taquine": "ajoute-moi sur Snap, c'est là-bas qu'on gère la logistique",
+"directe": "je pensais à un café en ville, tu en dis quoi ?",
+"detendue": "propose et je suis",
+"lecon": "Vu en vrai : un prétexte drôle."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Insta",
+"conversation": "Elle : je suis libre samedi",
+"taquine": "moi aussi, quelle coïncidence",
+"directe": "parfait, 15h au café du centre ?",
+"detendue": "cool, tu préfères quoi ?",
+"lecon": "Valider vite et proposer."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Appli (utilisatrice)",
+"conversation": "Lui : on se voit quand ?",
+"taquine": "quand tu proposes un endroit qui me plaît",
+"directe": "samedi après-midi ça me va",
+"detendue": "je suis libre ce week-end",
+"lecon": "Côté utilisatrice : on peut cadrer."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Insta",
+"conversation": "Elle : tu proposes quoi ?",
+"taquine": "un café, et si tu t'ennuies je paie le deuxième",
+"directe": "café ou balade, au choix",
+"detendue": "un truc simple, un café ?",
+"lecon": "Une proposition simple."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Insta",
+"conversation": "Elle : ok on peut se voir",
+"taquine": "je savais que tu allais craquer",
+"directe": "super, je t'envoie l'adresse",
+"detendue": "cool, j'ai hâte",
+"lecon": "Confirmer sans en faire trop."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Insta",
+"conversation": "Elle : faut voir selon mon planning",
+"taquine": "je pensais pas avoir écrit à une ministre",
+"directe": "dis-moi tes disponibilités, je m'adapte",
+"detendue": "pas de souci, dis-moi",
+"lecon": "Vu en vrai : l'inversion de statut."
+},
+{
+"cat": "Relance",
+"contexte": "Insta, 3 jours sans réponse",
+"conversation": "Lui : (dernier message sans réponse)",
+"taquine": "je déclare officiellement cette conversation portée disparue",
+"directe": "toujours partante pour le café ou je laisse tomber ?",
+"detendue": "alors, tu as survécu à ta semaine ?",
+"lecon": "Une seule relance."
+},
+{
+"cat": "Relance",
+"contexte": "Insta, elle avait parlé d'un examen",
+"conversation": "Elle (il y a 1 semaine) : j'ai un gros examen lundi",
+"taquine": "alors, l'examen ? tu as tout cassé ?",
+"directe": "ton examen s'est bien passé ? on fête ça ?",
+"detendue": "alors cet examen ?",
+"lecon": "Rebondir sur un détail qu'elle avait donné."
+},
+{
+"cat": "Relance",
+"contexte": "Snap, elle a posté une nouvelle story",
+"conversation": "",
+"taquine": "je vois que tu es vivante, ça me rassure",
+"directe": "ta story m'a fait penser à toi, on se voit bientôt ?",
+"detendue": "c'était où ça ?",
+"lecon": "Rebondir sur un post récent."
+},
+{
+"cat": "Relance",
+"contexte": "Appli, conversation morte",
+"conversation": "",
+"taquine": "on reprend la conversation là où on l'avait laissée, ou on fait semblant de ne pas se connaître ?",
+"directe": "je relance une seule fois : un café cette semaine ?",
+"detendue": "au fait, tu as fini ta série ?",
+"lecon": "Léger, sans reproche."
+},
+{
+"cat": "Relance",
+"contexte": "Insta, une semaine",
+"conversation": "",
+"taquine": "sondage rapide : tu es occupée, tu as perdu ton téléphone, ou tu m'as oublié ?",
+"directe": "je préfère te demander directement : ça te dit toujours de se voir ?",
+"detendue": "coucou, ça va depuis ?",
+"lecon": "Choix multiples drôles."
+},
+{
+"cat": "Relance",
+"contexte": "Insta",
+"conversation": "Elle : désolée j'ai pas vu ton message",
+"taquine": "pas grave, je t'ai pardonnée",
+"directe": "pas de souci. alors, ce café ?",
+"detendue": "t'inquiète. tu fais quoi de beau ?",
+"lecon": "Pas de reproche."
+},
+{
+"cat": "Relance",
+"contexte": "Insta, après une longue absence",
+"conversation": "",
+"taquine": "c'est le retour du gars aux blagues nulles",
+"directe": "ça fait longtemps, on se voit cette semaine ?",
+"detendue": "tu deviens quoi ?",
+"lecon": "Assumer le temps passé."
+},
+{
+"cat": "Après le rendez-vous",
+"contexte": "Le lendemain matin",
+"conversation": "",
+"taquine": "j'ai encore le goût du café d'hier, c'est ta faute",
+"directe": "j'ai passé un très bon moment hier, on remet ça ?",
+"detendue": "bien rentrée hier ?",
+"lecon": "Écrire le lendemain matin, pas des jours plus tard."
+},
+{
+"cat": "Après le rendez-vous",
+"contexte": "Le lendemain",
+"conversation": "Elle : merci pour hier c'était cool",
+"taquine": "merci à toi, même si tu as triché au jeu",
+"directe": "c'était top. prochaine fois c'est toi qui choisis l'endroit",
+"detendue": "oui j'ai adoré",
+"lecon": "Proposer la suite."
+},
+{
+"cat": "Après le rendez-vous",
+"contexte": "Après un bon rendez-vous",
+"conversation": "Elle : j'ai passé une bonne soirée",
+"taquine": "je sais, j'étais là",
+"directe": "moi aussi, on se refait ça samedi ?",
+"detendue": "moi aussi, vraiment",
+"lecon": "Confirmer l'intérêt."
+},
+{
+"cat": "Après le rendez-vous",
+"contexte": "Après un rendez-vous moyen",
+"conversation": "Elle : c'était sympa",
+"taquine": "sympa, je prends ça comme une victoire",
+"directe": "je suis content de t'avoir vue",
+"detendue": "merci à toi, bonne journée",
+"lecon": "Ne pas forcer si l'énergie est basse."
+},
+{
+"cat": "Après le rendez-vous",
+"contexte": "Deux jours après",
+"conversation": "",
+"taquine": "je pense encore à ta blague sur les pigeons",
+"directe": "on se voit ce week-end ?",
+"detendue": "ta semaine se passe bien ?",
+"lecon": "Rappeler un moment partagé."
+},
+{
+"cat": "Signal rouge",
+"contexte": "Insta",
+"conversation": "Elle : je suis pas intéressée désolée",
+"taquine": "pas de souci, merci d'être honnête. bonne continuation",
+"directe": "ok, ça marche. prends soin de toi",
+"detendue": "reçu, bonne soirée",
+"lecon": "On respecte et on n'insiste pas."
+},
+{
+"cat": "Signal rouge",
+"contexte": "Insta",
+"conversation": "Elle : j'ai un copain",
+"taquine": "il a de la chance. bonne soirée",
+"directe": "pas de souci, désolé du dérangement",
+"detendue": "ok, belle journée à toi",
+"lecon": "Sortir avec classe."
+},
+{
+"cat": "Signal rouge",
+"contexte": "Insta",
+"conversation": "Elle : tu me mets mal à l'aise",
+"taquine": "désolé, ce n'était pas mon intention. je te laisse tranquille",
+"directe": "pardon, je m'arrête là. bonne soirée",
+"detendue": "excuse-moi, je n'insiste pas",
+"lecon": "S'excuser et partir."
+},
+{
+"cat": "Signal rouge",
+"contexte": "Snap",
+"conversation": "Elle : je préfère qu'on reste amis",
+"taquine": "ça marche, l'amitié avec moi c'est premium",
+"directe": "pas de souci, je respecte ça",
+"detendue": "d'accord, ça me va",
+"lecon": "Accepter vraiment, sans arrière-pensée."
+},
+{
+"cat": "Signal rouge",
+"contexte": "Insta",
+"conversation": "Elle : je ne cherche personne en ce moment",
+"taquine": "je comprends, bonne continuation",
+"directe": "pas de souci, bon courage pour tout",
+"detendue": "ok, prends soin de toi",
+"lecon": "Respecter son moment."
+},
+{
+"cat": "Signal rouge",
+"contexte": "Insta",
+"conversation": "Elle : tu insistes trop",
+"taquine": "tu as raison, désolé. je m'arrête là",
+"directe": "pardon, bonne soirée",
+"detendue": "compris, je te laisse",
+"lecon": "Reconnaître et arrêter."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Snap",
+"conversation": "Elle : tu fais quoi ce soir ?",
+"taquine": "je réfléchis à une excuse pour te voir",
+"directe": "rien de prévu, on se voit ?",
+"detendue": "je me pose. et toi ?",
+"lecon": "Elle ouvre une porte : on la prend."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Insta",
+"conversation": "Elle : deux vérités et un mensonge, vas-y",
+"taquine": "je joue du clavier, je cuisine bien, je n'ai jamais perdu un pari",
+"directe": "je te le dis autour d'un café, c'est plus drôle",
+"detendue": "à toi d'abord",
+"lecon": "Le jeu qui fait le plus répondre."
+},
+{
+"cat": "Réponse – elle est joueuse",
+"contexte": "Appli",
+"conversation": "Elle : t'es grand ?",
+"taquine": "assez pour attraper ce qui est en haut de l'étagère",
+"directe": "1m80, et toi ?",
+"detendue": "assez grand, pourquoi ?",
+"lecon": "Réponse simple, humour possible."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Insta",
+"conversation": "Elle : j'ai jamais testé ce café",
+"taquine": "alors on le teste ensemble, on donne une note",
+"directe": "on y va samedi ?",
+"detendue": "il paraît qu'il est bon",
+"lecon": "Sa phrase devient une sortie."
+},
+{
+"cat": "Vers le rendez-vous",
+"contexte": "Snap",
+"conversation": "Elle : je m'ennuie",
+"taquine": "je suis un excellent remède contre l'ennui",
+"directe": "on va marcher un peu ?",
+"detendue": "qu'est-ce qui se passe ?",
+"lecon": "Proposer une sortie simple."
+},
+{
+"cat": "Réponse – énergie basse",
+"contexte": "Appli",
+"conversation": "Elle : (répond 6 heures après)",
+"taquine": "je vois que tu prends le temps de réfléchir à tes réponses",
+"directe": "pas de souci. je propose : un café ce week-end ?",
+"detendue": "ça va depuis ?",
+"lecon": "Ne jamais reprocher le délai."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : elle au marché africain",
+"conversation": "",
+"taquine": "tu as négocié ou tu as payé le prix touriste ?",
+"directe": "tu as acheté quoi de bon ?",
+"detendue": "c'est quel marché ? ça a l'air animé",
+"lecon": "Rebondir sur le lieu."
+},
+{
+"cat": "Premier message – story",
+"contexte": "Story : un sondage Insta 'pizza ou burger ?'",
+"conversation": "",
+"taquine": "j'ai voté pizza, j'attends mes résultats",
+"directe": "tu votes quoi, toi ? je veux savoir si on peut s'entendre",
+"detendue": "burger, sans hésiter",
+"lecon": "Le sondage est une invitation à répondre."
+},
+{
+"cat": "Premier message – appli de rencontre",
+"contexte": "Bio : « fan de musique gospel »",
+"conversation": "",
+"taquine": "tu chantes à la chorale ou juste sous la douche ?",
+"directe": "quel est ton chant préféré ?",
+"detendue": "tu vas à quelle église ?",
+"lecon": "Un intérêt commun = une porte."
+},
+{
+"cat": "Relance",
+"contexte": "Insta, après sa fête d'anniversaire",
+"conversation": "",
+"taquine": "joyeux anniversaire en retard, c'est pour ça qu'il y a un cadeau en retard aussi",
+"directe": "joyeux anniversaire ! on fête ça autour d'un café ?",
+"detendue": "tu as bien fêté ?",
+"lecon": "Une date est une bonne raison de relancer."
+},
+{
+"cat": "Réponse – objection",
+"contexte": "Insta",
+"conversation": "Elle : t'es sûr que t'es pas un fake ?",
+"taquine": "un fake n'aurait pas des blagues aussi nulles",
+"directe": "on peut se voir en vrai pour vérifier",
+"detendue": "vrai de vrai, promis",
+"lecon": "Prouver par l'humour ou la rencontre."
+}
+]

@@ -1,0 +1,337 @@
+[
+ {
+  "id": "f001",
+  "category": "Psychologie",
+  "text": "Effet Zeigarnik : on se souvient mieux des tâches inachevées que des tâches terminées. C'est pour ça qu'une liste de choses à faire soulage l'esprit."
+ },
+ {
+  "id": "f002",
+  "category": "Psychologie",
+  "text": "Effet de simple exposition : plus on voit quelque chose (un visage, une chanson), plus on a tendance à l'apprécier. Robert Zajonc l'a montré en 1968."
+ },
+ {
+  "id": "f003",
+  "category": "Psychologie",
+  "text": "Biais de confirmation : on cherche plus volontiers les informations qui confirment ce qu'on pense déjà. Le contrer : chercher exprès l'avis contraire."
+ },
+ {
+  "id": "f004",
+  "category": "Psychologie",
+  "text": "Effet Dunning-Kruger (1999) : les personnes débutantes dans un domaine ont tendance à surestimer leur niveau, et les experts à le sous-estimer."
+ },
+ {
+  "id": "f005",
+  "category": "Psychologie",
+  "text": "Effet Pygmalion : les attentes d'un enseignant influencent la réussite de ses élèves. Croire en quelqu'un peut vraiment l'aider à progresser."
+ },
+ {
+  "id": "f006",
+  "category": "Psychologie",
+  "text": "Aversion à la perte : selon Kahneman et Tversky, perdre 100 $ fait environ deux fois plus mal que gagner 100 $ fait plaisir."
+ },
+ {
+  "id": "f007",
+  "category": "Psychologie",
+  "text": "Mémoire de travail : George Miller parlait de 7 éléments (plus ou moins 2) en 1956 ; les travaux récents parlent plutôt d'environ 4 blocs d'information."
+ },
+ {
+  "id": "f008",
+  "category": "Psychologie",
+  "text": "Le sourire est contagieux : voir quelqu'un sourire active chez nous les muscles du sourire, souvent sans qu'on s'en rende compte."
+ },
+ {
+  "id": "f009",
+  "category": "Histoire de l'Afrique",
+  "text": "En 1324, Mansa Moussa, empereur du Mali, fit le pèlerinage à La Mecque avec tant d'or qu'il en aurait fait baisser le cours au Caire pendant des années."
+ },
+ {
+  "id": "f010",
+  "category": "Histoire de l'Afrique",
+  "text": "Aux XVe et XVIe siècles, Tombouctou (Mali) était un grand centre de savoir : des milliers de manuscrits y sont encore conservés aujourd'hui."
+ },
+ {
+  "id": "f011",
+  "category": "Histoire de l'Afrique",
+  "text": "Le Grand Zimbabwe est une cité de pierre construite entre le XIe et le XVe siècle, sans mortier. Le pays lui doit son nom."
+ },
+ {
+  "id": "f012",
+  "category": "Histoire de l'Afrique",
+  "text": "Au XVIe siècle, le roi Afonso Ier du Kongo écrivit au roi du Portugal pour protester contre la traite des esclaves. Ses lettres existent toujours."
+ },
+ {
+  "id": "f013",
+  "category": "Histoire de l'Afrique",
+  "text": "La reine Nzinga (Ndongo et Matamba, dans l'Angola actuel) a tenu tête aux Portugais pendant des décennies au XVIIe siècle."
+ },
+ {
+  "id": "f014",
+  "category": "Histoire de l'Afrique",
+  "text": "En 1896, à la bataille d'Adoua, l'Éthiopie de Ménélik II a battu l'armée italienne et gardé son indépendance."
+ },
+ {
+  "id": "f015",
+  "category": "Histoire de l'Afrique",
+  "text": "Le 30 juin 1960, le Congo belge devient indépendant. Ce jour-là, Patrice Lumumba prononce un discours resté célèbre."
+ },
+ {
+  "id": "f016",
+  "category": "Histoire de l'Afrique",
+  "text": "À Lalibela (Éthiopie), des églises entières ont été taillées directement dans la roche, autour des XIIe et XIIIe siècles."
+ },
+ {
+  "id": "f017",
+  "category": "Histoire de l'Afrique",
+  "text": "L'os d'Ishango, trouvé dans l'actuelle RDC et vieux d'environ 20 000 ans, porte des encoches que certains voient comme l'un des plus anciens objets mathématiques."
+ },
+ {
+  "id": "f018",
+  "category": "Histoire de l'Afrique",
+  "text": "La Charte du Manden, attribuée à l'empire de Soundiata Keïta au XIIIe siècle et transmise oralement, est inscrite au patrimoine immatériel de l'UNESCO."
+ },
+ {
+  "id": "f019",
+  "category": "Histoire de l'Afrique",
+  "text": "Le Soudan compte environ 200 pyramides nubiennes, notamment à Méroé : plus que l'Égypte."
+ },
+ {
+  "id": "f020",
+  "category": "Histoire de l'Afrique",
+  "text": "En 218 avant J.-C., le général carthaginois Hannibal (Carthage était dans l'actuelle Tunisie) traversa les Alpes avec des éléphants."
+ },
+ {
+  "id": "f021",
+  "category": "Histoire de l'Afrique",
+  "text": "L'université al-Qarawiyyin de Fès, au Maroc, fondée en 859 par Fatima al-Fihri, est souvent citée comme la plus ancienne université encore en activité."
+ },
+ {
+  "id": "f022",
+  "category": "Histoire du monde",
+  "text": "Cléopâtre a vécu plus près de nous dans le temps que de la construction de la grande pyramide de Gizeh."
+ },
+ {
+  "id": "f023",
+  "category": "Histoire du monde",
+  "text": "La guerre la plus courte de l'histoire : la guerre anglo-zanzibarite de 1896, qui dura moins d'une heure."
+ },
+ {
+  "id": "f024",
+  "category": "Histoire du monde",
+  "text": "En 1804, Haïti devient indépendante après la seule révolte d'esclaves victorieuse de l'histoire : la première république noire."
+ },
+ {
+  "id": "f025",
+  "category": "Histoire du monde",
+  "text": "Le mur de Berlin est tombé le 9 novembre 1989, après avoir divisé la ville pendant 28 ans."
+ },
+ {
+  "id": "f026",
+  "category": "Histoire du monde",
+  "text": "Vers 1450, l'imprimerie de Gutenberg a rendu les livres beaucoup moins chers et a accéléré la diffusion des idées en Europe."
+ },
+ {
+  "id": "f027",
+  "category": "Économie",
+  "text": "En 2008, le Zimbabwe a imprimé un billet de 100 000 milliards de dollars zimbabwéens à cause de l'hyperinflation."
+ },
+ {
+  "id": "f028",
+  "category": "Économie",
+  "text": "La règle de 72 : divise 72 par ton taux d'intérêt annuel pour savoir en combien d'années ton argent double. À 7 %, environ 10 ans."
+ },
+ {
+  "id": "f029",
+  "category": "Économie",
+  "text": "La loi de Pareto (80/20) vient d'une observation de Vilfredo Pareto : environ 20 % des Italiens possédaient 80 % des terres."
+ },
+ {
+  "id": "f030",
+  "category": "Économie",
+  "text": "Lancé au Kenya en 2007, M-Pesa a rendu l'argent mobile courant en Afrique de l'Est, bien avant beaucoup de pays riches."
+ },
+ {
+  "id": "f031",
+  "category": "Économie",
+  "text": "La RDC produit environ 70 % du cobalt mondial, un métal essentiel aux batteries des téléphones et des voitures électriques."
+ },
+ {
+  "id": "f032",
+  "category": "Économie",
+  "text": "Adam Smith a publié « La Richesse des nations » en 1776, considéré comme l'un des textes fondateurs de l'économie moderne."
+ },
+ {
+  "id": "f033",
+  "category": "Économie",
+  "text": "Le coût d'opportunité : le vrai prix d'un choix, c'est ce que tu abandonnes pour le faire (temps, argent, autre option)."
+ },
+ {
+  "id": "f034",
+  "category": "Technologie",
+  "text": "Le premier SMS de l'histoire, « Merry Christmas », a été envoyé en décembre 1992."
+ },
+ {
+  "id": "f035",
+  "category": "Technologie",
+  "text": "En 1947, l'équipe de Grace Hopper a trouvé un papillon de nuit coincé dans un ordinateur : on l'a collé dans le cahier comme le premier « bug »."
+ },
+ {
+  "id": "f036",
+  "category": "Technologie",
+  "text": "Ada Lovelace est considérée comme la première programmeuse : en 1843, elle a écrit un algorithme pour la machine analytique de Babbage."
+ },
+ {
+  "id": "f037",
+  "category": "Technologie",
+  "text": "L'ordinateur de guidage d'Apollo 11 avait environ 4 Ko de mémoire vive. Ton téléphone en a des millions de fois plus."
+ },
+ {
+  "id": "f038",
+  "category": "Technologie",
+  "text": "Le premier site web, créé par Tim Berners-Lee au CERN, a été mis en ligne en 1991. Il est toujours consultable."
+ },
+ {
+  "id": "f039",
+  "category": "Technologie",
+  "text": "Le mot « robot » vient du tchèque « robota » (travail forcé). Il apparaît en 1920 dans une pièce de Karel Čapek."
+ },
+ {
+  "id": "f040",
+  "category": "Technologie",
+  "text": "La disposition QWERTY des claviers date des machines à écrire des années 1870."
+ },
+ {
+  "id": "f041",
+  "category": "Géopolitique",
+  "text": "L'Union africaine compte 55 États membres : tous les pays du continent."
+ },
+ {
+  "id": "f042",
+  "category": "Géopolitique",
+  "text": "Environ un cinquième du pétrole consommé dans le monde passe par le détroit d'Ormuz, entre l'Iran et Oman."
+ },
+ {
+  "id": "f043",
+  "category": "Géopolitique",
+  "text": "L'ONU a été fondée en 1945. Elle compte aujourd'hui 193 États membres."
+ },
+ {
+  "id": "f044",
+  "category": "Géopolitique",
+  "text": "Au Conseil de sécurité de l'ONU, cinq pays ont un droit de veto : la Chine, les États-Unis, la France, le Royaume-Uni et la Russie."
+ },
+ {
+  "id": "f045",
+  "category": "Géopolitique",
+  "text": "Ouvert en 1869, le canal de Suez évite aux navires de contourner l'Afrique par le cap de Bonne-Espérance."
+ },
+ {
+  "id": "f046",
+  "category": "Géopolitique",
+  "text": "La Zone de libre-échange continentale africaine (ZLECAf) a commencé ses échanges en 2021. Elle vise un marché de plus d'un milliard de personnes."
+ },
+ {
+  "id": "f047",
+  "category": "Géopolitique",
+  "text": "Le Grand barrage de la Renaissance, construit par l'Éthiopie sur le Nil Bleu, est une source de tensions avec l'Égypte et le Soudan."
+ },
+ {
+  "id": "f048",
+  "category": "Sciences",
+  "text": "Une journée sur Vénus (une rotation, environ 243 jours terrestres) dure plus longtemps qu'une année vénusienne (environ 225 jours)."
+ },
+ {
+  "id": "f049",
+  "category": "Sciences",
+  "text": "La lumière du Soleil met environ 8 minutes et 20 secondes pour arriver jusqu'à nous."
+ },
+ {
+  "id": "f050",
+  "category": "Sciences",
+  "text": "Ton cerveau représente environ 2 % de ta masse mais consomme environ 20 % de ton énergie."
+ },
+ {
+  "id": "f051",
+  "category": "Sciences",
+  "text": "Les bananes sont très légèrement radioactives à cause du potassium qu'elles contiennent. Rien de dangereux !"
+ },
+ {
+  "id": "f052",
+  "category": "Nature",
+  "text": "La pieuvre a trois cœurs et un sang bleu."
+ },
+ {
+  "id": "f053",
+  "category": "Nature",
+  "text": "Le fleuve Congo est le plus profond du monde : plus de 220 mètres par endroits."
+ },
+ {
+  "id": "f054",
+  "category": "Nature",
+  "text": "Les fourmis existent depuis plus de 100 millions d'années : elles ont côtoyé les dinosaures."
+ },
+ {
+  "id": "f055",
+  "category": "Nature",
+  "text": "Le miel se conserve extrêmement longtemps : on en a retrouvé, encore conservé, dans des tombes égyptiennes millénaires."
+ },
+ {
+  "id": "f056",
+  "category": "Langues et cultures",
+  "text": "L'Afrique compte plus de 2 000 langues, soit environ un tiers des langues du monde."
+ },
+ {
+  "id": "f057",
+  "category": "Langues et cultures",
+  "text": "Le lingala s'est en grande partie répandu comme langue de commerce le long du fleuve Congo."
+ },
+ {
+  "id": "f058",
+  "category": "Langues et cultures",
+  "text": "Le swahili contient de nombreux mots d'origine arabe, héritage des échanges commerciaux sur la côte est-africaine."
+ },
+ {
+  "id": "f059",
+  "category": "Langues et cultures",
+  "text": "La rumba congolaise est inscrite au patrimoine culturel immatériel de l'UNESCO depuis 2021."
+ },
+ {
+  "id": "f060",
+  "category": "Langues et cultures",
+  "text": "Le blues et le jazz ont des racines dans les musiques d'Afrique de l'Ouest."
+ },
+ {
+  "id": "f061",
+  "category": "Sport",
+  "text": "La distance du marathon (42,195 km) a été fixée aux Jeux olympiques de Londres en 1908."
+ },
+ {
+  "id": "f062",
+  "category": "Sport",
+  "text": "En 1960, l'Éthiopien Abebe Bikila a gagné le marathon olympique de Rome… pieds nus."
+ },
+ {
+  "id": "f063",
+  "category": "Sport",
+  "text": "En 1990, le Cameroun est devenu le premier pays africain à atteindre les quarts de finale d'une Coupe du monde."
+ },
+ {
+  "id": "f064",
+  "category": "Canada",
+  "text": "Le Canada possède le plus long littoral du monde : plus de 200 000 km."
+ },
+ {
+  "id": "f065",
+  "category": "Canada",
+  "text": "Ottawa a été choisie comme capitale en 1857 par la reine Victoria."
+ },
+ {
+  "id": "f066",
+  "category": "Développement personnel",
+  "text": "Il faut en moyenne environ deux mois pour qu'un nouveau comportement devienne automatique, selon une étude de l'University College London (2009)."
+ },
+ {
+  "id": "f067",
+  "category": "Développement personnel",
+  "text": "Écrire ses objectifs et en parler à quelqu'un augmente les chances de les tenir : la personne devient ton partenaire de responsabilité."
+ }
+]

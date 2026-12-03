@@ -1,0 +1,287 @@
+[
+ {
+  "id": "c001",
+  "category": "Fou rire",
+  "text": "Parle avec un accent de pirate pendant ta prochaine conversation de 5 minutes. Arrr !"
+ },
+ {
+  "id": "c002",
+  "category": "Fou rire",
+  "text": "Envoie à un ami une photo de ton repas en la décrivant comme un plat de restaurant 5 étoiles."
+ },
+ {
+  "id": "c003",
+  "category": "Fou rire",
+  "text": "Invente un surnom de super-héros pour trois personnes que tu croises aujourd'hui (dans ta tête, ou à voix haute si tu oses)."
+ },
+ {
+  "id": "c004",
+  "category": "Fou rire",
+  "text": "Fais une critique de film… d'un objet de ta chambre. Note sur 10, avec suspense."
+ },
+ {
+  "id": "c005",
+  "category": "Fou rire",
+  "text": "Raconte une blague nulle à quelqu'un. Le but : qu'il soupire, pas qu'il rie."
+ },
+ {
+  "id": "c006",
+  "category": "Fou rire",
+  "text": "Mets une chanson et fais un playback dramatique de 30 secondes comme si c'était un clip."
+ },
+ {
+  "id": "c007",
+  "category": "Fou rire",
+  "text": "Écris un poème de 4 lignes sur ton petit-déjeuner."
+ },
+ {
+  "id": "c008",
+  "category": "Gentillesse",
+  "text": "Envoie un message à quelqu'un que tu n'as pas contacté depuis longtemps juste pour prendre de ses nouvelles."
+ },
+ {
+  "id": "c009",
+  "category": "Gentillesse",
+  "text": "Fais un vrai compliment précis à un collègue ou un camarade (pas « t'es cool », quelque chose de précis)."
+ },
+ {
+  "id": "c010",
+  "category": "Gentillesse",
+  "text": "Remercie quelqu'un qui ne s'y attend pas : chauffeur de bus, caissier, agent d'entretien."
+ },
+ {
+  "id": "c011",
+  "category": "Gentillesse",
+  "text": "Laisse un avis positif à un petit commerce que tu aimes bien."
+ },
+ {
+  "id": "c012",
+  "category": "Gentillesse",
+  "text": "Appelle un membre de ta famille et demande-lui son meilleur souvenir d'enfance."
+ },
+ {
+  "id": "c013",
+  "category": "Gentillesse",
+  "text": "Aide quelqu'un sans qu'il te le demande, et ne le dis à personne."
+ },
+ {
+  "id": "c014",
+  "category": "Social",
+  "text": "Engage une petite conversation avec un inconnu (file d'attente, bus, café). 3 phrases suffisent."
+ },
+ {
+  "id": "c015",
+  "category": "Social",
+  "text": "Demande à quelqu'un sa recommandation de chanson du moment et écoute-la jusqu'au bout."
+ },
+ {
+  "id": "c016",
+  "category": "Social",
+  "text": "Pose à un ami une question que tu ne lui as jamais posée : « C'est quoi ton rêve un peu fou ? »"
+ },
+ {
+  "id": "c017",
+  "category": "Social",
+  "text": "Souris à 5 personnes aujourd'hui. Compte combien te sourient en retour."
+ },
+ {
+  "id": "c018",
+  "category": "Social",
+  "text": "Apprends le prénom de quelqu'un que tu croises souvent sans le connaître."
+ },
+ {
+  "id": "c019",
+  "category": "Cerveau",
+  "text": "Apprends 5 mots dans une langue que tu ne parles pas, et place-en un dans une conversation."
+ },
+ {
+  "id": "c020",
+  "category": "Cerveau",
+  "text": "Retiens un numéro de téléphone important par cœur aujourd'hui."
+ },
+ {
+  "id": "c021",
+  "category": "Cerveau",
+  "text": "Explique un concept de tes cours en 3 phrases, comme si tu parlais à un enfant de 10 ans."
+ },
+ {
+  "id": "c022",
+  "category": "Cerveau",
+  "text": "Trouve 10 mots qui riment avec « Ola »."
+ },
+ {
+  "id": "c023",
+  "category": "Cerveau",
+  "text": "Calcule de tête combien de jours tu as vécu jusqu'à aujourd'hui. Vérifie ensuite."
+ },
+ {
+  "id": "c024",
+  "category": "Cerveau",
+  "text": "Lis un article sur un pays africain que tu connais mal et retiens un fait à raconter."
+ },
+ {
+  "id": "c025",
+  "category": "Cerveau",
+  "text": "Résous un sudoku ou une grille de mots croisés sans aide."
+ },
+ {
+  "id": "c026",
+  "category": "Créatif",
+  "text": "Prends une photo artistique d'un objet banal sous un angle inhabituel."
+ },
+ {
+  "id": "c027",
+  "category": "Créatif",
+  "text": "Invente une recette avec seulement 3 ingrédients que tu as chez toi."
+ },
+ {
+  "id": "c028",
+  "category": "Créatif",
+  "text": "Compose une petite mélodie de 8 notes au clavier et donne-lui un titre épique."
+ },
+ {
+  "id": "c029",
+  "category": "Créatif",
+  "text": "Dessine ton autoportrait en 60 secondes, sans gommer."
+ },
+ {
+  "id": "c030",
+  "category": "Créatif",
+  "text": "Écris le début d'une histoire qui commence par « Ce matin-là, Ottawa s'est réveillée sans couleurs… »"
+ },
+ {
+  "id": "c031",
+  "category": "Créatif",
+  "text": "Crée une playlist de 5 chansons pour une scène de film imaginaire. Donne un nom au film."
+ },
+ {
+  "id": "c032",
+  "category": "Corps",
+  "text": "Fais 20 squats en te brossant les dents (oui, en même temps)."
+ },
+ {
+  "id": "c033",
+  "category": "Corps",
+  "text": "Marche 15 minutes sans téléphone et note 3 choses que tu n'avais jamais remarquées."
+ },
+ {
+  "id": "c034",
+  "category": "Corps",
+  "text": "Bois 6 verres d'eau aujourd'hui. Coche-les un par un."
+ },
+ {
+  "id": "c035",
+  "category": "Corps",
+  "text": "Monte toutes les marches que tu croises aujourd'hui au lieu de prendre l'ascenseur."
+ },
+ {
+  "id": "c036",
+  "category": "Corps",
+  "text": "Étire-toi 5 minutes avant de dormir."
+ },
+ {
+  "id": "c037",
+  "category": "Corps",
+  "text": "Danse sur une chanson entière, seul dans ta chambre, comme si personne ne regardait."
+ },
+ {
+  "id": "c038",
+  "category": "Zen",
+  "text": "Passe 10 minutes sans aucun écran, juste avec tes pensées."
+ },
+ {
+  "id": "c039",
+  "category": "Zen",
+  "text": "Écris 3 choses pour lesquelles tu es reconnaissant aujourd'hui."
+ },
+ {
+  "id": "c040",
+  "category": "Zen",
+  "text": "Range un seul tiroir. Juste un. Savoure le résultat."
+ },
+ {
+  "id": "c041",
+  "category": "Zen",
+  "text": "Respire profondément 10 fois de suite : 4 secondes inspire, 6 secondes expire."
+ },
+ {
+  "id": "c042",
+  "category": "Zen",
+  "text": "Écris une lettre à toi-même dans 5 ans. Garde-la dans ton journal Ola."
+ },
+ {
+  "id": "c043",
+  "category": "Zen",
+  "text": "Couche-toi 30 minutes plus tôt que d'habitude."
+ },
+ {
+  "id": "c044",
+  "category": "Audace",
+  "text": "Porte un vêtement ou une couleur que tu ne portes jamais."
+ },
+ {
+  "id": "c045",
+  "category": "Audace",
+  "text": "Commande au café quelque chose que tu n'as jamais goûté."
+ },
+ {
+  "id": "c046",
+  "category": "Audace",
+  "text": "Pose une question en cours ou au travail, même si tu as peur qu'elle soit « bête »."
+ },
+ {
+  "id": "c047",
+  "category": "Audace",
+  "text": "Prends une nouvelle route pour aller quelque part de connu."
+ },
+ {
+  "id": "c048",
+  "category": "Audace",
+  "text": "Chante à voix haute dans la voiture, fenêtres ouvertes (si la route s'y prête)."
+ },
+ {
+  "id": "c049",
+  "category": "Audace",
+  "text": "Dis « non » poliment à une chose que tu n'as pas envie de faire."
+ },
+ {
+  "id": "c050",
+  "category": "Musique",
+  "text": "Joue au clavier une chanson que tu entends à la radio aujourd'hui, à l'oreille."
+ },
+ {
+  "id": "c051",
+  "category": "Musique",
+  "text": "Apprends le titre et l'artiste d'une rumba congolaise classique et écoute-la."
+ },
+ {
+  "id": "c052",
+  "category": "Musique",
+  "text": "Écoute un style de musique que tu n'écoutes jamais pendant 15 minutes."
+ },
+ {
+  "id": "c053",
+  "category": "Finances",
+  "text": "Note toutes tes dépenses d'aujourd'hui, même un café."
+ },
+ {
+  "id": "c054",
+  "category": "Finances",
+  "text": "Trouve un abonnement que tu n'utilises plus et décide si tu le gardes."
+ },
+ {
+  "id": "c055",
+  "category": "Organisation",
+  "text": "Planifie ta journée de demain en 5 lignes avant de dormir."
+ },
+ {
+  "id": "c056",
+  "category": "Organisation",
+  "text": "Fais en 2 minutes une tâche que tu repousses depuis une semaine."
+ },
+ {
+  "id": "c057",
+  "category": "Organisation",
+  "text": "Vide la galerie de ton téléphone de 30 photos inutiles."
+ }
+]
