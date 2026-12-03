@@ -37,8 +37,9 @@ struct GamesView: View {
 
     private func gameButton(_ title: String, _ symbol: String, _ mode: ChatMode, _ starter: String) -> some View {
         Button { services.openChat(mode, starter: starter) } label: {
-            Label { Text(title).foregroundStyle(.primary) } icon: { Image(systemName: symbol) }
+            Label { Text(title).foregroundStyle(.primary) } icon: { Image(systemName: symbol).foregroundStyle(.blue) }
         }
+        .buttonStyle(.plain)
     }
 }
 

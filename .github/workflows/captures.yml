@@ -3,10 +3,7 @@
 name: Captures d'écran
 
 on:
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["Ola/**", "project.yml", ".github/workflows/captures.yml"]
+  workflow_dispatch:   # lancé à la main, pour ne pas prendre le Mac de la compilation de l'IPA
 
 permissions:
   contents: write
