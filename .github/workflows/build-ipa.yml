@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -24,6 +24,7 @@ jobs:
           echo "Xcode utilisé : $XCODE"
           sudo xcode-select -s "$XCODE"
           xcodebuild -version
+          ls -d /Applications/Xcode*.app
 
       - name: Générer le projet Xcode
         run: |
