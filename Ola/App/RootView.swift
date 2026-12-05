@@ -51,9 +51,10 @@ struct LockScreen: View {
 
     var body: some View {
         ZStack {
-            LinearGradient(colors: [.indigo, .purple], startPoint: .top, endPoint: .bottom).ignoresSafeArea()
+            LinearGradient(colors: [Color(red: 0.12, green: 0.11, blue: 0.23), Color(red: 0.05, green: 0.05, blue: 0.12)], startPoint: .top, endPoint: .bottom).ignoresSafeArea()
             VStack(spacing: 18) {
-                Image(systemName: "sparkles").font(.system(size: 56)).foregroundStyle(.white)
+                Image("Logo").resizable().frame(width: 110, height: 110)
+                    .clipShape(.rect(cornerRadius: 26)).shadow(radius: 12)
                 Text("Ola").font(.largeTitle.weight(.bold)).foregroundStyle(.white)
                 Text("Ton espace privé").foregroundStyle(.white.opacity(0.85))
                 if let m = lock.message { Text(m).font(.footnote).foregroundStyle(.white).multilineTextAlignment(.center).padding(.horizontal) }
@@ -62,7 +63,7 @@ struct LockScreen: View {
                 } label: {
                     Label("Déverrouiller", systemImage: "faceid").font(.headline).padding(.horizontal, 22).padding(.vertical, 12)
                 }
-                .buttonStyle(.borderedProminent).tint(.white).foregroundStyle(.indigo)
+                .buttonStyle(.borderedProminent).tint(Color(red: 1, green: 0.35, blue: 0.5)).foregroundStyle(.white)
             }
         }
     }
