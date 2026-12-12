@@ -32,6 +32,6 @@ Application iPhone **personnelle et privée**, avec **sa propre IA** : un modèl
 
 ## Limites honnêtes
 
-- Le code n'a **jamais été compilé** (écrit sans Mac). La première compilation sur GitHub signalera sans doute quelques erreurs à corriger.
+- Le code est **compilé et fonctionnel** : l'app est construite sur GitHub Actions et tourne sur iPhone.
 - Un modèle qui tient dans un téléphone est **moins fort que ChatGPT ou Claude**. Il est bon pour discuter, conseiller et proposer des messages, mais il peut se tromper sur des faits. Les faits du jour intégrés à l'app, eux, sont vérifiés.
 - Avec un Apple ID gratuit, l'app doit être **renouvelée tous les 7 jours**. SideStore le fait automatiquement.
