@@ -21,7 +21,7 @@ Le principe : un Mac gratuit de **GitHub** compile l'app et fabrique le fichier 
 3. Onglet **Actions** → **Construire Ola.ipa** → **Run workflow**.
 4. Quand la pastille devient verte ✅ (≈ 20 min), ouvre l'exécution et télécharge **Ola-ipa** en bas de la page (c'est un zip qui contient `Ola.ipa`).
    - Astuce : crée une version (**Releases → Create a new release**, tag `v1.0`). Le fichier `Ola.ipa` est alors téléchargeable directement depuis Safari sur l'iPhone.
-5. Si la pastille est rouge ❌, ouvre l'étape en erreur et copie-moi les lignes qui contiennent `error:`. On corrige ensemble : le code n'a encore jamais été compilé.
+5. Si la pastille est rouge ❌, ouvre l'étape en erreur et copie-moi les lignes qui contiennent `error:`. On corrige ensemble.
 
 ## Étape 2 — Installer SideStore (une seule fois, ≈ 15 min)
 
